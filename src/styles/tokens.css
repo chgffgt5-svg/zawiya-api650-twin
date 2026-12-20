@@ -1,0 +1,98 @@
+:root {
+  --fs: 15px;
+  --font-ar: "Tajawal", "Cairo", "SF Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --radius-hero: 16px;
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-pill: 999px;
+
+  /* ISA-101 High-Performance HMI — Pure Obsidian & Calm Emerald */
+  --bg: #000000;
+  --bg-subtle: #060809;
+  --stage-bg: #000000;
+  --surface: #0b0e11;
+  --surface-2: #11161a;
+  --surface-hover: #171e24;
+  --glass: rgba(11, 15, 18, 0.78);
+  --glass-strong: rgba(8, 11, 14, 0.90);
+
+  --border: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --ink: #f3f5f7;
+  --ink-dim: #a3adb8;
+  --ink-muted: #6c7784;
+
+  /* Signature Emerald Accent (Active / Nominal Control) */
+  --emerald: #10b981;
+  --emerald-bright: #34d399;
+  --emerald-soft: rgba(16, 185, 129, 0.14);
+  --emerald-ring: rgba(52, 211, 153, 0.36);
+
+  /* Strict Semantic Status Coding (Excursions Only) */
+  --good: #34d399;
+  --good-soft: rgba(52, 211, 153, 0.12);
+  --warn: #f59e0b;
+  --warn-soft: rgba(245, 158, 11, 0.14);
+  --bad: #f43f5e;
+  --bad-soft: rgba(244, 63, 94, 0.16);
+  --info: #38bdf8;
+
+  /* Scientific Inferno Thermal Scale (Weld Pool & HAZ Cross-Section) */
+  --inferno-1400: #fcffa4;
+  --inferno-1050: #f98e09;
+  --inferno-750: #bc3754;
+  --inferno-500: #57106e;
+  --inferno-ambient: #0d0818;
+
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.75);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--fs);
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ar);
+  line-height: 1.55;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ltr-num {
+  direction: ltr;
+  unicode-bidi: embed;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--emerald-bright);
+  outline-offset: 2px;
+}
